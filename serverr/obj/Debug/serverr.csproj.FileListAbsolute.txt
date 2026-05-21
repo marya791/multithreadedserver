@@ -1,0 +1,10 @@
+C:\Users\MARIAM\source\repos\serverr\bin\Debug\serverr.exe.config
+C:\Users\MARIAM\source\repos\serverr\bin\Debug\serverr.exe
+C:\Users\MARIAM\source\repos\serverr\bin\Debug\serverr.pdb
+C:\Users\MARIAM\source\repos\serverr\obj\Debug\serverr.csproj.AssemblyReference.cache
+C:\Users\MARIAM\source\repos\serverr\obj\Debug\serverr.Form1.resources
+C:\Users\MARIAM\source\repos\serverr\obj\Debug\serverr.Properties.Resources.resources
+C:\Users\MARIAM\source\repos\serverr\obj\Debug\serverr.csproj.GenerateResource.cache
+C:\Users\MARIAM\source\repos\serverr\obj\Debug\serverr.csproj.CoreCompileInputs.cache
+C:\Users\MARIAM\source\repos\serverr\obj\Debug\serverr.exe
+C:\Users\MARIAM\source\repos\serverr\obj\Debug\serverr.pdb

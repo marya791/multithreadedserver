@@ -1,0 +1,10 @@
+C:\Users\MARIAM\source\repos\clientt\bin\Debug\clientt.exe.config
+C:\Users\MARIAM\source\repos\clientt\bin\Debug\clientt.exe
+C:\Users\MARIAM\source\repos\clientt\bin\Debug\clientt.pdb
+C:\Users\MARIAM\source\repos\clientt\obj\Debug\clientt.csproj.AssemblyReference.cache
+C:\Users\MARIAM\source\repos\clientt\obj\Debug\clientt.Form1.resources
+C:\Users\MARIAM\source\repos\clientt\obj\Debug\clientt.Properties.Resources.resources
+C:\Users\MARIAM\source\repos\clientt\obj\Debug\clientt.csproj.GenerateResource.cache
+C:\Users\MARIAM\source\repos\clientt\obj\Debug\clientt.csproj.CoreCompileInputs.cache
+C:\Users\MARIAM\source\repos\clientt\obj\Debug\clientt.exe
+C:\Users\MARIAM\source\repos\clientt\obj\Debug\clientt.pdb
